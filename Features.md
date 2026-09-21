@@ -269,7 +269,7 @@ View historical data:
 
 Narrow down your analytics by:
 
-![Analytics Filters 1](screenshots/analytics_3.png)
+![Analytics Filters 1](screenshots/analytics_3_v2.png)
 
 ![Analytics Filters 2](screenshots/analytics_4.png)
 
