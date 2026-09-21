@@ -25,9 +25,6 @@
   - Setup & configuration
   - Filters & role pings
   - Thread targeting
-- [Analytics](Analytics)
-  - Statistics & records
-  - Squad planner
 
 ## 🛠️ Settings
 - [Settings Overview](Settings)
