@@ -48,7 +48,6 @@ Each log card displays key information at a glance:
 |--------|------|----------|
 | **Stats** | 📊 | Opens detailed combat stats modal with boon uptime, player DPS, squad mechanics |
 | **Open Log** | 🔗 | Opens the full log report in your browser |
-
 | **Copy Link** | 📋 | Copies the dps.report URL to clipboard |
 | **2D Replay** | 🎮 | Opens an interactive 2D visualization of the fight |
 
