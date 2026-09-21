@@ -181,6 +181,10 @@ Sessions are **time-based containers** for folders:
 
 The **Clears Tab** tracks your weekly raid and strike clears.
 
+![Clears Tab 1](screenshots/clears_1.png)
+
+![Clears Tab 2](screenshots/clears_2.png)
+
 ### Weekly Raid Clears
 
 Shows a checklist of all raid bosses with:
@@ -193,7 +197,7 @@ Shows a checklist of all raid bosses with:
 
 | Type | Bosses Tracked |
 |------|----------------|
-| **Raids** | All encounters from Spirit Vale to Hall of Chains |
+| **Raids** | All encounters from Spirit Vale to Mount Balrior |
 | **Strikes** | Icebrood Construct, Fraenir of Jormag, etc. |
 
 ### How It Works
