@@ -106,6 +106,9 @@ Click the bar to expand the full queue drawer with per-log status.
 ### Filters
 
 Filter your feed by:
+
+![Filters](screenshots/filters.png)
+
 - **Boss** — Specific encounter
 - **Mode** — Normal, CM, LCM, QP
 - **Outcome** — Kill, Wipe
