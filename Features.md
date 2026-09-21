@@ -222,6 +222,10 @@ A special badge appears for the **Daily Raid** boss. This rotates daily accordin
 
 The **Analytics Tab** provides detailed statistics for your raid, strike, and fractal encounters.
 
+![Analytics Overview](screenshots/analytics_1.png)
+
+![Analytics Charts](screenshots/analytics_2.png)
+
 ### Overview Dashboard
 
 | Metric | Description |
@@ -264,6 +268,11 @@ View historical data:
 ### Filters
 
 Narrow down your analytics by:
+
+![Analytics Filters 1](screenshots/analytics_3.png)
+
+![Analytics Filters 2](screenshots/analytics_4.png)
+
 - Date range
 - Encounter type (Raids/Strikes/Fractals)
 - Mode (Normal/CM/LCM/QP)
