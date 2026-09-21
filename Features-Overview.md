@@ -113,7 +113,11 @@ Filter your feed by:
 - **Mode** — Normal, CM, LCM, QP
 - **Outcome** — Kill, Wipe
 - **Date** — Time range (Today, 7 days, 30 days, This month, Custom)
-- **Has notes** — Only logs with notes attached
+- **Professions** — Filter by profession (core → elite spec)
+
+![Professions Step 1](screenshots/professions_1.png)
+
+![Professions Step 2](screenshots/professions_2.png)
 
 ### Capture Sessions
 
