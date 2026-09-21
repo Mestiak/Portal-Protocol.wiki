@@ -288,13 +288,6 @@ Filter to a Cerus fight and a **Leaderboard** appears with a Load button. Click 
 - Malice damage
 - Avg DPS
 
-### Combat Stats Modal
-
-Click any log to open detailed combat stats:
-- **Boon Uptime** — Per-player boon keeping (color-coded)
-- **Player Performance** — DPS, cleave, max DPS
-- **Squad Mechanics** — Rage hits, orb efficiency, etc.
-
 ---
 
 ## Summary
