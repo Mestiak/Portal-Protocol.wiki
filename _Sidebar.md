@@ -17,6 +17,10 @@
 
 ## ✨ Features
 - [Feature Overview](Features)
+  - Log Feed, Folders, Sessions
+  - Weekly Clears
+  - Discord Webhooks
+  - Analytics & Combat Stats
 - [Discord Webhooks](Discord-Webhooks)
   - Setup & configuration
   - Filters & role pings
@@ -25,7 +29,19 @@
   - Statistics & records
   - Squad planner
 
-## 🛠️ Support
+## 🛠️ Settings
+- [Settings Overview](Settings)
+  - General & Appearance
+  - Upload & Integrations
+  - Storage & Cache
+  - Backup & Restore
+
+## 📋 Extras
+- [Features Overview](Features-Overview)
+  - Uploads Feed tab
+  - Folders tab
+  - Clears tab
+  - Analytics tab
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 

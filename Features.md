@@ -21,6 +21,13 @@ Browse all uploads with:
 ### Notes
 Attach notes to individual logs — useful for tracking strategy discussions, loot drops, or personal reminders. Notes persist across app restarts.
 
+### Weekly Clears
+Track your weekly raid clears:
+- Checklist of all raid bosses
+- Daily/weekly clear badges
+- CM clear tracking
+- Auto-detection from uploaded logs
+
 ## Discord Integration
 
 ### Rich Embeds
@@ -37,7 +44,7 @@ Send formatted kill/wipe notifications to Discord channels with:
 - **Boss filters** — Only notify for specific bosses
 
 ### Role Pings
-Configure named Discord roles to ping when a matching log is uploaded. Supports:
+Configure named Discord roles to ping when a matching log is uploaded:
 - @everyone / @here
 - Custom named roles (e.g., @RaidLead, @Healer)
 - Per-webhook role configurations
@@ -65,10 +72,16 @@ Send a sample embed to verify your webhook configuration before relying on it fo
 ### Squad Planner
 Plan raid compositions with role assignments. Track subgroup assignments and share with your static.
 
+### Combat Stats
+Detailed per-log statistics:
+- **Boon Uptime** — Per-player boon keeping (color-coded)
+- **Player Performance** — DPS, cleave, max DPS
+- **Squad Mechanics** — Rage hits, orb efficiency, shadows
+
 ## Quality of Life
 
 ### Auto-Update
-Built-in Tauri updater checks for new releases on startup. Downloads and installs updates automatically.
+Built-in Tauri updater checks for new releases on startup. Downloads and install updates automatically.
 
 ### Export
 Copy formatted log summaries for Discord or forums. Supports multiple formatting options.
@@ -81,7 +94,18 @@ Find logs quickly by:
 - Date range
 - Has notes
 
-### Customizable UI
-- Dark theme (default)
-- Configurable log card density
-- Collapsible sidebar
+### Keyboard Shortcuts
+- `Ctrl+O` — Open logs folder
+- `Ctrl+U` — Upload logs
+- `Ctrl+R` — Refresh feed
+- `Ctrl+,` — Open settings
+- `Ctrl+Q` — Quit app
+
+### Wingman Integration
+Send logs to GW2 Wingman for stat tracking. Supports:
+- Auto-upload to Wingman
+- Retry failed imports
+- Account linking
+
+### WvW Support
+Optional WvW mode — logs appear as a separate group and are excluded from Wingman uploads.
