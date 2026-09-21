@@ -2,6 +2,10 @@
 
 Portal Protocol can send formatted Discord notifications for every log upload (success or failure).
 
+![Webhook Example 1](screenshots/webhook_1.png)
+
+![Webhook Example 2](screenshots/webhook_2.png)
+
 ## Setup
 
 ### 1. Create a Discord Webhook
