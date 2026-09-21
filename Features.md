@@ -184,7 +184,7 @@ The **Clears Tab** tracks your weekly raid and strike clears.
 ### Weekly Raid Clears
 
 Shows a checklist of all raid bosses with:
-- **Boss portrait** and name
+- **Boss Name** — The encounter name
 - **Daily/Weekly badge** — Marks if it's a daily or weekly clear
 - **CM indicator** — If you have a CM clear this week
 - **Status** — Cleared (green) or Not yet (gray)
@@ -195,14 +195,18 @@ Shows a checklist of all raid bosses with:
 |------|----------------|
 | **Raids** | All encounters from Spirit Vale to Hall of Chains |
 | **Strikes** | Icebrood Construct, Fraenir of Jormag, etc. |
-| **Fractals** | Some fractal bosses (configurable) |
-| **Convergences** | Decima, Greer, Ura |
 
 ### How It Works
 
 - **Auto-detection** — Uploaded logs automatically mark bosses as cleared
 - **Weekly reset** — Resets on Tuesday (GW2 weekly reset)
 - **CM tracking** — Separate column for Challenge Mode clears
+
+### Reset Countdowns
+
+The tab displays time remaining until:
+- **Daily Reset** — Countdown to next daily raid rotation
+- **Weekly Reset** — Countdown to next weekly clear reset (Tuesday)
 
 ### Daily Raid Badge
 
