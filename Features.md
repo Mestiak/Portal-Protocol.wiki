@@ -26,17 +26,7 @@ The **Uploads Feed** is the main view you see when you open Portal Protocol. It'
 
 Each log card displays key information at a glance:
 
-```
-┌─────────────────────────────────────────────────────┐
-│ [Boss Icon]  Boss Name        [CM] [LCM] [QP]      │
-│              ⏱ Duration  |  👥 10 Players           │
-
-├─────────────────────────────────────────────────────┤
-│  [📊 Stats]  [🔗 Open Log]  [📋 Copy]  [🎮 Replay]  │
-│  [📝 Notes]  [🏅 VL]  [📂 Move]  [💾 Save]  [⋯]    │
-│         [✈️ Wingman]  [❓ Troubleshoot]             │
-└─────────────────────────────────────────────────────┘
-```
+![Log Card](screenshots/log_card.png)
 
 #### Card Header
 
