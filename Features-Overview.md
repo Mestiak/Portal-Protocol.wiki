@@ -78,6 +78,8 @@ Additional actions accessible via the three-dot menu:
 
 When a log is being processed, a stage stepper shows real-time progress:
 
+![Active Upload Stepper](screenshots/active_upload.png)
+
 | Stage | Description |
 |-------|-------------|
 | **Queued** | Log is waiting in the upload queue |
