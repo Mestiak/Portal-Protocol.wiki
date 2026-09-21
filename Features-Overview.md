@@ -38,7 +38,6 @@ Each log card displays key information at a glance:
 | **Duration** | Fight length (e.g., "5:23") |
 | **Player count** | Number of players in the squad |
 | **Boss HP** | Remaining HP at wipe or "Killed" on successful clears |
-
 | **Timestamp** | When the log was uploaded |
 
 #### Card Buttons
