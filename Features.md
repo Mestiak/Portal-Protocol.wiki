@@ -135,6 +135,8 @@ This is useful for organizing logs by raid night without manual sorting.
 
 **Folders** let you organize your logs into custom groups.
 
+![Folders](screenshots/folders.png)
+
 ### Use Cases
 
 - Group logs by **static** (e.g., "Team Madness", "Datard Strats")
