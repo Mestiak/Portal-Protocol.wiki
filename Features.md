@@ -114,6 +114,7 @@ Filter your feed by:
 - **Outcome** — Kill, Wipe
 - **Date** — Time range (Today, 7 days, 30 days, This month, Custom)
 - **Professions** — Filter by profession (core → elite spec)
+- **Has Notes** — Only show logs with notes attached
 
 ![Professions Step 1](screenshots/professions_1.png)
 

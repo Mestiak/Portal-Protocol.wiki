@@ -21,6 +21,10 @@
   - Folders tab
   - Clears tab
   - Analytics tab
+- [Log Formatter](Log-Formatter)
+  - Format options
+  - Character limit
+  - Copy to clipboard
 - [Discord Webhooks](Discord-Webhooks)
   - Setup & configuration
   - Filters & role pings
