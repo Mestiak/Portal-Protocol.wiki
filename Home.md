@@ -2,6 +2,8 @@
 
 Welcome to the Portal Protocol documentation. This wiki covers everything from installation to advanced configuration.
 
+![Uploads Feed](screenshots/upload_feed.png)
+
 ## Quick Navigation
 
 | Page | Description |

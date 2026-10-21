@@ -14,12 +14,16 @@ Click the **Analytics** tab in the main navigation to view your statistics.
 - **Wipes** — Failed attempts
 - **Success Rate** — Percentage of clears
 
+![Analytics Overview](screenshots/analytics_1.png)
+
 ### Boss Breakdown
 View statistics per boss:
 - Clear count
 - Fastest kill
 - Average duration
 - Success rate
+
+![Analytics Charts](screenshots/analytics_2.png)
 
 ### Mode Distribution
 - **Normal Mode** — Standard encounters
@@ -48,6 +52,10 @@ Narrow down your analytics by:
 - Encounter type (Raids/Strikes/Fractals)
 - Mode (Normal/CM/LCM/QP)
 - Specific bosses
+
+![Analytics Filters](screenshots/analytics_3_v2.png)
+
+![Analytics Filters 2](screenshots/analytics_4.png)
 
 ## Data Source
 
