@@ -38,8 +38,14 @@
   - Backup & Restore
 
 ## 📋 Support
-- [Troubleshooting](Troubleshooting)
-- [FAQ](FAQ)
+|- [Troubleshooting](Troubleshooting)
+|- [FAQ](FAQ)
+
+## 📝 Patch Notes
+|- [0.7.2](Patch-Notes-0.7.2)
+|- [0.7.1](Patch-Notes-0.7.1)
+|- [0.7.0](Patch-Notes-0.7.0)
+|- [0.6.9](Patch-Notes-0.6.9)
 
 ---
 
@@ -54,6 +60,6 @@
 
 <div align="center">
 
-*Wiki last updated: September 2026*
+*Wiki last updated: October 2026*
 
 </div>
