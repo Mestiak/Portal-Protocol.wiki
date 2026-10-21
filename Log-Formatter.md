@@ -36,6 +36,8 @@ Click **📋 Copy** to copy the formatted report to your clipboard. A brief "Cop
 
 ### Example Output
 
+![Log Formatter](screenshots/log_formatter.png)
+
 ```markdown
 **Raid Wing 1 - Spirit Vale**
 ─────────────────────────────
@@ -48,14 +50,40 @@ Best Pull: Matthias 12.5% HP Left
 
 ### Supported Content
 
+The formatter automatically organizes logs by their content type and displays:
+
 | Content Type | Example |
 |--------------|---------|
-| Raids | Wing-by-wing breakdown |
-| Strikes | Individual boss results |
-| Fractals | Boss segments |
-| Convergences | Multi-boss instances |
+| **Raids** | Wing-by-wing breakdown with boss names |
+| **Strikes** | Mission name + boss results |
+| **Fractals** | Boss segments |
+| **Convergences** | Multi-boss instances |
 
-## Tips
+### Raid Wing Formatting
+
+For raids, the formatter groups logs by wing and includes:
+
+```
+**Raid Wing 1 - Spirit Vale**
+─────────────────────────────
+Boss 1 Name — Result
+Boss 2 Name — Result
+─────────────────────────────
+```
+
+### Strike Mission Formatting
+
+For strikes, the formatter shows the mission name:
+
+```
+**Voice and Claw of the Fallen**
+─────────────────────────────
+Voice — Kill
+Claw — Kill
+─────────────────────────────
+```
+
+### Tips
 
 - **Filter first**, then format — the report only includes visible (filtered) logs
 - **Multi-select** to include multiple wings in one report

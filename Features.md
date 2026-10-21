@@ -1,111 +1,302 @@
-# Features
+# Features Overview
 
-## Log Management
+## Uploads Feed Tab
 
-### Auto-Upload
-Portal Protocol watches your ArcDPS logs folder and automatically uploads new logs to dps.report. No manual intervention needed — just raid as usual.
+The **Uploads Feed** is the main view you see when you open Portal Protocol. It's your real-time dashboard for all log activity.
 
-### Log Feed
-Browse all uploads with:
-- Boss icons and encounter type badges
-- CM/QP/LCM mode indicators
-- Kill/Wipe status with duration
-- Squad composition breakdown
-- Clickable links to dps.report
+### How It Works
 
-### Sessions & Folders
-- **Sessions** — Group logs by raid night, week, or any custom period
-- **Folders** — Organize logs into custom folders with drag-and-drop
-- **Search** — Find logs by boss, mode, outcome, or date
+| Source | What Happens |
+|--------|-------------|
+| **New logs** | When ArcDPS creates a new `.evtc` file in your watched folder, it appears here automatically |
+| **Dragged logs** | Drag and drop `.evtc` or `.zevtc` files anywhere on the app to queue them for upload |
+| **Upload Queue** | Bottom bar shows queued, active, completed, and skipped (deduplicated) uploads |
+| **Auto-Upload** | Enabled by default — the app watches your ArcDPS folder and uploads without manual intervention |
 
-### Notes
-Attach notes to individual logs — useful for tracking strategy discussions, loot drops, or personal reminders. Notes persist across app restarts.
+### Feed vs History
 
-### Weekly Clears
-Track your weekly raid clears:
-- Checklist of all raid bosses
-- Daily/weekly clear badges
-- CM clear tracking
-- Auto-detection from uploaded logs
+| Tab | Purpose | Persistence |
+|-----|---------|-------------|
+| **Uploads Feed** | Real-time view of uploads in progress and recently completed | Temporary — logs move to History after completion |
+| **History** | Complete archive of all uploaded logs | Permanent — logs stay until manually deleted |
 
-## Discord Integration
+> **Important:** Deleting a log from the Uploads Feed **only removes it from this view**. The log remains in your History. To permanently delete, remove it from the History tab.
 
-### Rich Embeds
-Send formatted kill/wipe notifications to Discord channels with:
-- Boss name, duration, success/failure
-- CM/LCM/QP badges
-- Squad composition
-- Link to full log on dps.report
+### Log Card Layout
 
-### Webhook Configuration
-- **Multiple webhooks** — Route different encounters to different channels
-- **Filters** — Only notify for specific encounter types (Raids, Strikes, Fractals, CMs)
-- **Outcome filters** — Only notify for kills, only for wipes, or both
-- **Boss filters** — Only notify for specific bosses
+Each log card displays key information at a glance:
 
-### Role Pings
-Configure named Discord roles to ping when a matching log is uploaded:
-- @everyone / @here
-- Custom named roles (e.g., @RaidLead, @Healer)
-- Per-webhook role configurations
+![Log Card](screenshots/log_card.png)
 
-### Thread Targeting
-Send webhook messages to Discord threads instead of the main channel. Useful for organizing logs by boss or week.
+#### Card Header
 
-### Test Button
-Send a sample embed to verify your webhook configuration before relying on it for real uploads.
+| Element | Description |
+|---------|-------------|
+| **Boss portrait** | Icon for the encounter (Ura, Twin Largos, Cerus, etc.) |
+| **Boss name** | Canonical name from EI or dps.report (e.g., "Twin Largos CM") |
+| **Mode badges** | CM (Challenge Mode), LCM (Legendary CM), QP (Quick Play), AHR (After Health Regen) |
+| **Duration** | Fight length (e.g., "5:23") |
+| **Player count** | Number of players in the squad |
+| **Boss HP** | Remaining HP at wipe or "Killed" on successful clears |
+| **Timestamp** | When the log was uploaded |
 
-## Analytics
+#### Card Buttons
 
-### Encounter Statistics
-- Clear counts by encounter type (Raids, Strikes, Fractals)
-- Boss-specific breakdowns
-- Mode splits (Normal, CM, LCM, Quick Play)
-- Success rate tracking
+##### Primary Actions (Always Visible)
+
+| Button | Icon | Function |
+|--------|------|----------|
+| **Stats** | 📊 | Opens detailed combat stats modal with boon uptime, player DPS, squad mechanics |
+| **Open Log** | 🔗 | Opens the full log report in your browser |
+| **Copy Link** | 📋 | Copies the dps.report URL to clipboard |
+| **2D Replay** | 🎮 | Opens an interactive 2D visualization of the fight |
+
+##### Secondary Actions (Visible on Hover/Expand)
+
+| Button | Icon | Function |
+|--------|------|----------|
+| **Notes** | 📝 | Add, view, or delete notes attached to this log. Badge shows note count |
+| **VL Rank** | 🏅 | View Void Lounge ranks awarded to this log |
+| **Move** | 📂 | Move log to a different subfolder within the same session |
+| **Save** | 💾 | Save log to a session/folder (appears when log isn't in a session) |
+| **Send to Wingman** | ✈️ | Manually trigger Wingman import for this log |
+| **Troubleshoot** | ❓ | Show diagnostic information (appears for failed uploads) |
+
+##### Overflow Menu (⋯)
+
+Additional actions accessible via the three-dot menu:
+
+| Action | Description |
+|--------|-------------|
+| **Retry Upload** | Re-attempt upload (for failed logs) |
+| **Open in Explorer** | Open the `.evtc` file location in file explorer |
+| **Copy Diagnostics** | Copy error details for troubleshooting |
+| **Save Diagnostics** | Save diagnostic report to a text file |
+| **Remove from Feed** | Delete this log from the Uploads Feed view (stays in History) |
+
+### Upload Stepper
+
+When a log is being processed, a stage stepper shows real-time progress:
+
+![Active Upload Stepper](screenshots/active_upload.png)
+
+| Stage | Description |
+|-------|-------------|
+| **Queued** | Log is waiting in the upload queue |
+| **Reading** | Reading the `.evtc` file from disk |
+| **Parsing** | Extracting data via Elite Insights (boss, HP, players, success) |
+| **Uploading** | Sending the file to dps.report |
+| **Resolved** | Upload complete — log now has a permalink |
+
+> **Parallel Processing:** Parsing and Uploading happen simultaneously. The card updates in real-time as each stage completes.
+
+### Upload Queue Bar
+
+The bottom bar shows upload progress at a glance:
+
+| State | Color | Description |
+|-------|-------|-------------|
+| **Queued** | ⬜ Gray | Logs waiting to be processed |
+| **Active** | 🟡 Yellow | Currently uploading (with spinner) |
+| **Done** | 🟢 Green | Successfully uploaded |
+| **Skipped** | 🟠 Amber | Duplicate (already in history) |
+
+Click the bar to expand the full queue drawer with per-log status.
+
+### Filters
+
+Filter your feed by:
+
+![Filters](screenshots/filters.png)
+
+- **Boss** — Specific encounter
+- **Mode** — Normal, CM, LCM, QP
+- **Outcome** — Kill, Wipe
+- **Date** — Time range (Today, 7 days, 30 days, This month, Custom)
+- **Professions** — Filter by profession (core → elite spec)
+- **Has Notes** — Only show logs with notes attached
+
+![Professions Step 1](screenshots/professions_1.png)
+
+![Professions Step 2](screenshots/professions_2.png)
+
+### Capture Sessions
+
+Capture Sessions let you automatically collect new logs into a folder:
+
+1. **Start Capture** — New logs are tagged with the session name
+2. **Pause/Resume** — Temporarily stop collecting
+3. **End Capture** — File collected logs into a subfolder
+
+This is useful for organizing logs by raid night without manual sorting.
+
+---
+
+## Folders Tab
+
+**Folders** let you organize your logs into custom groups.
+
+![Folders](screenshots/folders.png)
+
+### Use Cases
+
+- Group logs by **static** (e.g., "Team Madness", "Datard Strats")
+- Group by **week** (e.g., "Week 34", "September Clears")
+- Group by **content** (e.g., "Raid Practice", "Fractal Runs")
+- Personal organization (e.g., "Best Pulls", "Learning Logs")
+
+### How It Works
+
+| Action | How |
+|--------|-----|
+| **Create folder** | Click "+" in the Folders panel |
+| **Add logs** | Drag cards from Feed to folder |
+| **Remove logs** | Drag out of folder or use card menu |
+| **Rename folder** | Double-click folder name |
+| **Delete folder** | Hover → click X (logs return to Feed) |
+| **Color folder** | Pick a color for visual organization |
+
+### Sessions
+
+Sessions are **time-based containers** for folders:
+- Each session represents a raid night or time period
+- Folders inside a session group logs from that period
+- Great for tracking progression over weeks
+
+### Example Structure
+
+```
+📂 Datard Strats (Session)
+  ├── 📁 Week 1 (Folder)
+  │   ├── Twin Largos — Wipe 45%
+  │   ├── Twin Largos — Wipe 12%
+  │   └── Twin Largos — Kill 5:23
+  └── 📁 Week 2 (Folder)
+      ├── Twin Largos — Kill 4:58
+      └── Ura — Wipe 30%
+```
+
+---
+
+## Clears Tab
+
+The **Clears Tab** tracks your weekly raid and strike clears.
+
+![Clears Tab 1](screenshots/clears_1.png)
+
+![Clears Tab 2](screenshots/clears_2.png)
+
+### Weekly Raid Clears
+
+Shows a checklist of all raid bosses with:
+- **Boss Name** — The encounter name
+- **Daily/Weekly badge** — Marks if it's a daily or weekly clear
+- **CM indicator** — If you have a CM clear this week
+- **Status** — Cleared (green) or Not yet (gray)
+
+### Supported Content
+
+| Type | Bosses Tracked |
+|------|----------------|
+| **Raids** | All encounters from Spirit Vale to Mount Balrior |
+| **Strikes** | Icebrood Construct, Fraenir of Jormag, etc. |
+
+### How It Works
+
+- **Auto-detection** — Uploaded logs automatically mark bosses as cleared
+- **Weekly reset** — Resets on Tuesday (GW2 weekly reset)
+- **CM tracking** — Separate column for Challenge Mode clears
+
+### Reset Countdowns
+
+The tab displays time remaining until:
+- **Daily Reset** — Countdown to next daily raid rotation
+- **Weekly Reset** — Countdown to next weekly clear reset (Tuesday)
+
+### Daily Raid Badge
+
+A special badge appears for the **Daily Raid** boss. This rotates daily according to GW2's daily raid rotation.
+
+---
+
+## Analytics Tab
+
+The **Analytics Tab** provides detailed statistics for your raid, strike, and fractal encounters.
+
+![Analytics Overview](screenshots/analytics_1.png)
+
+![Analytics Charts](screenshots/analytics_2.png)
+
+### Overview Dashboard
+
+| Metric | Description |
+|--------|-------------|
+| **Total Encounters** | All logs tracked |
+| **Clears** | Successful kills |
+| **Wipes** | Failed attempts |
+| **Success Rate** | Percentage of clears |
+
+### Boss Breakdown
+
+View statistics per boss:
+- Clear count
+- Fastest kill
+- Average duration
+- Success rate
+
+### Mode Distribution
+
+See how your logs split across modes:
+- **Normal Mode** — Standard encounters
+- **Challenge Mode (CM)** — CM encounters
+- **Legendary CM (LCM)** — LCM encounters
+- **Quick Play (QP)** — Quick Play mode
 
 ### Personal Records
-- Fastest kills per boss
-- Best pull percentages
-- CM completion times
-- Historical trends
 
-### Squad Planner
-Plan raid compositions with role assignments. Track subgroup assignments and share with your static.
+Track your best performances:
+- **Fastest Kills** — Quickest clear per boss
+- **Best Pulls** — Highest HP burned on wipe
+- **CM Times** — Completion times for challenge modes
 
-### Combat Stats
-Detailed per-log statistics:
-- **Boon Uptime** — Per-player boon keeping (color-coded)
-- **Player Performance** — DPS, cleave, max DPS
-- **Squad Mechanics** — Rage hits, orb efficiency, shadows
+### Trends
 
-## Quality of Life
+View historical data:
+- Clears over time (daily/weekly/monthly)
+- Success rate trends
+- Most-played encounters
 
-### Auto-Update
-Built-in Tauri updater checks for new releases on startup. Downloads and install updates automatically.
+### Filters
 
-### Export
-Copy formatted log summaries for Discord or forums. Supports multiple formatting options.
+Narrow down your analytics by:
 
-### Search & Filter
-Find logs quickly by:
-- Boss name
-- Mode (CM, LCM, QP, Normal)
-- Outcome (Kill, Wipe)
+![Analytics Filters 1](screenshots/analytics_3_v2.png)
+
+![Analytics Filters 2](screenshots/analytics_4.png)
+
 - Date range
-- Has notes
+- Encounter type (Raids/Strikes/Fractals)
+- Mode (Normal/CM/LCM/QP)
+- Specific bosses
+- Profession (core → elite spec)
 
-### Keyboard Shortcuts
-- `Ctrl+O` — Open logs folder
-- `Ctrl+U` — Upload logs
-- `Ctrl+R` — Refresh feed
-- `Ctrl+,` — Open settings
-- `Ctrl+Q` — Quit app
+### Cerus Leaderboard
 
-### Wingman Integration
-Send logs to GW2 Wingman for stat tracking. Supports:
-- Auto-upload to Wingman
-- Retry failed imports
-- Account linking
+Filter to a Cerus fight and a **Leaderboard** appears with a Load button. Click it to aggregate every matching log into per-player rankings:
+- Orbs collected
+- Cry of Rage hits
+- Envy Wall strips
+- Malice damage
+- Avg DPS
 
-### WvW Support
-Optional WvW mode — logs appear as a separate group and are excluded from Wingman uploads.
+---
+
+## Summary
+
+| Tab | Purpose |
+|-----|---------|
+| **Uploads Feed** | Real-time view of uploads in progress and recently completed |
+| **History** | Complete archive of all uploaded logs |
+| **Folders** | Organize logs into custom groups and sessions |
+| **Clears** | Track weekly raid/strike clear progress |
+| **Analytics** | View statistics, records, and trends |
