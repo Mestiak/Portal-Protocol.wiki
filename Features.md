@@ -75,6 +75,22 @@ Additional actions accessible via the three-dot menu:
 | **Save Diagnostics** | Save diagnostic report to a text file |
 | **Remove from Feed** | Delete this log from the Uploads Feed view (stays in History) |
 
+### Wingman Badges
+
+When Wingman uploads are enabled, each log card shows a Wingman status badge:
+
+| Badge | Color | Spinner | When |
+|---|---|---|---|
+| Imported | emerald | no | Already in Wingman's database |
+| Verifying… | light blue | yes | Re-checking Wingman's database (2-min cooldown) |
+| Uploading… | purple | yes | Elite Insights running + bundle sending |
+| Pending | amber | no | Started, waiting for Wingman; click to re-check |
+| Completed | green | no | Fresh import succeeded |
+| Send to Wingman | red | no | Import failed (Wingman unreachable); click to retry |
+| Wingman offline | slate | no | Wingman service down; retries when it recovers |
+| Retrying in Xs | slate | no | Failed retry waiting for next attempt (backoff) |
+| Paused | slate | no | Uploads paused, log queued |
+
 ### Upload Stepper
 
 When a log is being processed, a stage stepper shows real-time progress:
