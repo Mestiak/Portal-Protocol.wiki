@@ -21,14 +21,17 @@
   - Folders tab
   - Clears tab
   - Analytics tab
+  - History tab
+- [Uploads Feed](Uploads-Feed)
+- [History](History)
+- [Folders](Folders)
+- [Clears](Clears)
+- [Analytics](Analytics)
+- [Squad Planner](Squad-Planner)
 - [Log Formatter](Log-Formatter)
-  - Format options
-  - Character limit
-  - Copy to clipboard
 - [Discord Webhooks](Discord-Webhooks)
-  - Setup & configuration
-  - Filters & role pings
-  - Thread targeting
+- [VL Ranks](VL-Ranks)
+- [Wingman](Wingman)
 
 ## 🛠️ Settings
 - [Settings Overview](Settings)
@@ -36,6 +39,7 @@
   - Upload & Integrations
   - Storage & Cache
   - Backup & Restore
+- [Database Maintenance](Database-Maintenance)
 
 ## 📋 Support
 |- [Troubleshooting](Troubleshooting)
