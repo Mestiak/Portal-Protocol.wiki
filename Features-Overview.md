@@ -46,7 +46,7 @@ Each log card displays key information at a glance:
 
 | Button | Icon | Function |
 |--------|------|----------|
-| **Stats** | 📊 | Opens detailed combat stats modal with boon uptime, player DPS, squad mechanics |
+| **Stats** | 📊 | Opens the [Stats Modal](Stats-Modal) with boon uptime, player DPS, defense/support summaries, and encounter mechanics |
 | **Open Log** | 🔗 | Opens the full log report in your browser |
 | **Copy Link** | 📋 | Copies the dps.report URL to clipboard |
 | **2D Replay** | 🎮 | Opens an interactive 2D visualization of the fight |
@@ -300,3 +300,4 @@ Filter to a Cerus fight and a **Leaderboard** appears with a Load button. Click 
 | **Folders** | Organize logs into custom groups and sessions |
 | **Clears** | Track weekly raid/strike clear progress |
 | **Analytics** | View statistics, records, and trends |
+| **Stats** | Combat analysis modal with boon uptime, defense/support summaries, and encounter mechanics |

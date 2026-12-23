@@ -22,6 +22,7 @@
   - Clears tab
   - Analytics tab
   - History tab
+- [Stats Modal](Stats-Modal)
 - [Uploads Feed](Uploads-Feed)
 - [History](History)
 - [Folders](Folders)
@@ -64,6 +65,6 @@
 
 <div align="center">
 
-*Wiki last updated: October 2026*
+*Wiki last updated: December 2026*
 
 </div>
