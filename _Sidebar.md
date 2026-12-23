@@ -47,6 +47,7 @@
 |- [FAQ](FAQ)
 
 ## 📝 Patch Notes
+|- [0.7.6](Patch-Notes-0.7.6)
 |- [0.7.2](Patch-Notes-0.7.2)
 |- [0.7.1](Patch-Notes-0.7.1)
 |- [0.7.0](Patch-Notes-0.7.0)

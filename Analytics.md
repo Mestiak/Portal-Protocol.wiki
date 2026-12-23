@@ -31,6 +31,12 @@ View statistics per boss:
 - **Legendary CM** — LCM encounters
 - **Quick Play** — Quick Play mode
 
+## Per-log Stats
+
+Click **Stats** on any log card to open the Stats Modal. It covers Boon Uptime, Defense, Support, phase breakdowns, and encounter-specific tabs for Cerus, Harvest Temple, Vale Guardian, Deimos, Dhuum CM, Statues of Darkness, Ura, and Aetherblade Hideout CM.
+
+See the [Stats Modal](Stats-Modal) page for the full feature breakdown and data limits.
+
 ## Personal Records
 
 Track your best performances:
